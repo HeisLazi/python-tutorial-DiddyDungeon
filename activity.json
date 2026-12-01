@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T03:29:21.945888+00:00",
+  "generated_at": "2026-12-01T10:57:14.808930+00:00",
   "source": "github-commit-history",
   "repository": "HeisLazi/python-tutorial-DiddyDungeon",
   "player_login": "HeisLazi",
@@ -8,12 +8,12 @@
   "current_streak": 0,
   "longest_streak": 9,
   "commits_7d": 0,
-  "commits_30d": 83,
+  "commits_30d": 82,
   "active_days_7d": 0,
-  "active_days_30d": 7,
+  "active_days_30d": 6,
   "active_branches_30d": 3,
-  "activity_score": 151,
-  "effective_commits_30d": 26,
+  "activity_score": 137,
+  "effective_commits_30d": 25,
   "total_unique_commits_scanned": 492,
   "last_active_day": "2026-11-19",
   "most_active_day_30d": {
@@ -21,10 +21,6 @@
     "commits": 25
   },
   "daily_30d": [
-    {
-      "date": "2026-11-01",
-      "commits": 1
-    },
     {
       "date": "2026-11-02",
       "commits": 0
@@ -140,16 +136,20 @@
     {
       "date": "2026-11-30",
       "commits": 0
+    },
+    {
+      "date": "2026-12-01",
+      "commits": 0
     }
   ],
   "branch_activity_30d": [
     {
       "branch": "feature/tauri-arcade",
-      "commits": 82
+      "commits": 81
     },
     {
       "branch": "feature/cloud-sync-desktop",
-      "commits": 72
+      "commits": 71
     },
     {
       "branch": "questlab-files/01-blackjack",
