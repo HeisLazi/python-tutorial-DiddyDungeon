@@ -58,11 +58,11 @@ Before signed-in cloud sync, `progress.json` is the canonical local learning/pla
 
 | Dev activity | Current |
 |---|---:|
-| Activity score | **137** |
+| Activity score | **118** |
 | Commit streak | **0 days** — best: 9 |
-| Commits | **0** / 7d · **82** / 30d |
-| Active dev days | **0** / 7d · **6** / 30d |
-| Active branches (30d) | **3** |
+| Commits | **0** / 7d · **81** / 30d |
+| Active dev days | **0** / 7d · **5** / 30d |
+| Active branches (30d) | **2** |
 | Last commit day | **2026-11-19** |
 
 `Activity score` is machine-derived from commit history. It rewards active days and streaks, caps effective commits per day, and does **not** grant learning XP or Mastery Shields.
