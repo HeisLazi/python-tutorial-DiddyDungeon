@@ -58,10 +58,10 @@ Before signed-in cloud sync, `progress.json` is the canonical local learning/pla
 
 | Dev activity | Current |
 |---|---:|
-| Activity score | **118** |
+| Activity score | **96** |
 | Commit streak | **0 days** — best: 9 |
-| Commits | **0** / 7d · **81** / 30d |
-| Active dev days | **0** / 7d · **5** / 30d |
+| Commits | **0** / 7d · **71** / 30d |
+| Active dev days | **0** / 7d · **4** / 30d |
 | Active branches (30d) | **2** |
 | Last commit day | **2026-11-19** |
 
