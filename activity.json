@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T09:41:09.012762+00:00",
+  "generated_at": "2026-12-14T10:00:23.038276+00:00",
   "source": "github-commit-history",
   "repository": "HeisLazi/python-tutorial-DiddyDungeon",
   "player_login": "HeisLazi",
@@ -8,12 +8,12 @@
   "current_streak": 0,
   "longest_streak": 9,
   "commits_7d": 0,
-  "commits_30d": 71,
+  "commits_30d": 67,
   "active_days_7d": 0,
-  "active_days_30d": 4,
+  "active_days_30d": 3,
   "active_branches_30d": 2,
-  "activity_score": 96,
-  "effective_commits_30d": 19,
+  "activity_score": 76,
+  "effective_commits_30d": 15,
   "total_unique_commits_scanned": 492,
   "last_active_day": "2026-11-19",
   "most_active_day_30d": {
@@ -21,10 +21,6 @@
     "commits": 25
   },
   "daily_30d": [
-    {
-      "date": "2026-11-14",
-      "commits": 4
-    },
     {
       "date": "2026-11-15",
       "commits": 25
@@ -140,16 +136,20 @@
     {
       "date": "2026-12-13",
       "commits": 0
+    },
+    {
+      "date": "2026-12-14",
+      "commits": 0
     }
   ],
   "branch_activity_30d": [
     {
       "branch": "feature/tauri-arcade",
-      "commits": 71
+      "commits": 67
     },
     {
       "branch": "feature/cloud-sync-desktop",
-      "commits": 61
+      "commits": 57
     }
   ]
 }
